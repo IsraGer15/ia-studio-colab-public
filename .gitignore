@@ -1,0 +1,24 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos y secretos
+.env
+.env.*
+.venv/
+venv/
+
+# Cachés locales y salidas pesadas
+IA_Studio/
+IA_Imagenes/
+hf_cache/
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+
+# Sistema
+.DS_Store
+Thumbs.db
